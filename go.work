@@ -1,0 +1,10 @@
+go 1.23.0
+
+toolchain go1.23.8
+
+use (
+	./pkg
+	./services/notification-service
+	./services/order-service
+	./services/payment-service
+)
